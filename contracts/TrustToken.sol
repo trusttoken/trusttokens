@@ -18,7 +18,7 @@ contract TrustToken is ValTokenWithHook, ClaimableContract {
     /**
      * @dev initialize trusttoken and give ownership to sender
      * This is necessary to set ownership for proxy
-     */
+     */ValTokenWithHook
     function initialize(Registry _registry) public {
         require(!initalized, "already initalized");
         registry_ = _registry;
