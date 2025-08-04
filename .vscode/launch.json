@@ -1,6 +1,21 @@
 {
     "configurations": [
         {
+            "name": "Launch Chrome",
+            "request": "launch",
+            "type": "chrome",
+            "url": "http://localhost:8080",
+            "webRoot": "${workspaceFolder}"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Run ganache-cli",
+            "runtimeExecutable": "ganache-cli",
+            "cwd": "${workspaceFolder}",
+            "args": []
+        },
+        {
             "name": "Containers: Python - Fastapi",
             "type": "docker",
             "request": "launch",
